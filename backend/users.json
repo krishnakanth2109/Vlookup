@@ -1,0 +1,8 @@
+{
+  "admin": {
+    "email": "admin@vlookupglobal.com",
+    "password": "Admin@123",
+    "resetToken": null,
+    "resetTokenExpires": null
+  }
+}
